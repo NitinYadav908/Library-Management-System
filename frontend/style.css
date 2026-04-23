@@ -1,0 +1,100 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+
+  /* Split background (half white, half blue) */
+  background: linear-gradient(to right, #ffffff 50%, #00060d 50%);
+  height: 100vh;
+}
+
+.container {
+  width: 500px;              /* Bigger size */
+  padding: 40px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+
+  /* Center perfectly */
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+h2 {
+  margin-bottom: 25px;
+}
+
+input {
+  width: 95%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #121519;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 15px;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #00050a;
+}
+
+a {
+  text-decoration: none;
+  color: #007bff;
+}
+.tagline {
+  font-size: 18px;
+  font-weight: bold;
+  color: #555;
+
+  margin-top: 10px;
+  margin-bottom: 20px;
+
+  letter-spacing: 1px;
+}
+
+/* Optional: make it more stylish */
+.tagline {
+  font-size: 20px;
+  font-weight: 600;
+  color: #f3f5f7;
+  background: #050000;
+  padding: 8px 12px;
+  border-radius: 8px;
+  display: inline-block;
+}
+.tagline {
+  font-family: 'Georgia', serif;
+  font-style: italic;
+  font-size: 18px;
+}
+h2 {
+ font-family: 'Georgia', serif;
+  font-style: italic;
+  font-size: 26px;
+  font-weight: 600;
+}
+h3 {
+ font-family: 'Georgia', serif;
+  font-style: italic;
+  font-size: 26px;
+  font-weight: 600;
+}
